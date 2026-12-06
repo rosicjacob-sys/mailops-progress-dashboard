@@ -1,0 +1,175 @@
+a{color:var(--info);text-decoration:none}a:hover{text-decoration:underline}
+.small{font-size:12px;color:var(--mut)}
+.bar{height:8px;background:#1a2334;border-radius:5px;overflow:hidden;margin-top:6px}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#5aa7ff,#a78bfa)}
+.kpi{font-size:30px;font-weight:800}
+.kpilabel{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.5px}
+.alert{border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:13.5px;border:1px solid}
+.al-bad{background:#2a1215;border-color:#6b2226;color:#ffb3b3}
+.al-warn{background:#2a2112;border-color:#6b4d1d;color:#ffdfae}
+.al-ok{background:#122a1e;border-color:#1d5c3f;color:#b8f5d0}
+.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+section{margin-bottom:26px}
+h3.sec{font-size:17px;margin:0 0 10px;display:flex;gap:10px;align-items:center}
+h3.sec small{color:var(--mut);font-weight:400;font-size:12px}
+footer{margin-top:34px;color:var(--mut);font-size:12.5px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>📧 MailOps <span>Readiness Command Center</span></h1>
+  <div class="sub">KumoMTA · Mailgun · Instantly · SES — server, email & tracking checks · 800k/month program · auto-updates every 6h from GitHub + live DNS in your browser</div>
+  <div class="meta">
+    <div>Last auto-check: <b id="generated">…</b></div>
+    <div>Page loaded: <b id="loaded">…</b></div>
+    <div>MailOps main: <b id="mainsha">…</b></div>
+    <div>Readiness: <b id="readypct">…</b></div>
+  </div>
+</div></header>
+<div class="wrap">
+<section id="alerts"><h3 class="sec">🚨 Alerts — what needs attention first <small>auto-computed</small></h3><div id="alertbox"></div></section>
+<section><div class="grid g3">
+  <div class="card"><div class="kpilabel">Ledger — open items</div><div class="kpi" id="k-open">…</div><div class="bar"><i id="k-openbar" style="width:0%"></i></div><div class="small" id="k-opennote"></div></div>
+  <div class="card"><div class="kpilabel">Sending volume now</div><div class="kpi">0 <span style="font-size:14px;color:var(--mut)">/day</span></div><div class="small">No KumoMTA server, no Mailgun lane, no Instantly workspace connected yet → warmup not started. 800k/month needs ~26.7k/day.</div></div>
+  <div class="card"><div class="kpilabel">Latest decision (auto from repo)</div><div class="kpi" style="font-size:15px;line-height:1.4;margin-top:6px" id="k-decision">…</div></div>
+</div></section>
+<section><h3 class="sec">🟢 DO NOW — in priority order <small>your owner task list; ticks saved in this browser</small></h3><div class="card" id="donow"></div></section>
+<section><h3 class="sec">🧠 KNOW — context in priority order</h3><div class="card" id="know"></div></section>
+<section><h3 class="sec">🌐 Domain & server checks <small>MX / SPF / DKIM / DMARC / link-CNAME / PTR / FCrDNS / blocklists — live in your browser via DNS-over-HTTPS; blocklist rows every 6h via the refresh bot</small></h3>
+<div class="card"><h2>Email-wise (per sending domain)</h2><div style="overflow-x:auto"><table id="domaintable"><thead><tr><th>Domain</th><th>Brand</th><th>MX</th><th>SPF</th><th>DKIM</th><th>DMARC</th><th>link. CNAME</th><th>Mailgun state</th></tr></thead><tbody></tbody></table></div>
+<details><summary>What each check means & how to fix</summary><div class="small" style="margin-top:8px">
+<b>MX</b> — root MX must match the lane the domain sends on (Google Workspace for Instantly lanes; KumoMTA needs bounce MX per T1-KUMO-REPLY-MX). <b>SPF</b> — root TXT v=spf1 must include the lane (google for Instantly; ip4: of the KumoMTA server for direct lanes). <b>DKIM</b> — selector TXT must publish v=DKIM1 (selector shown on the Brand Hub DNS card; per-domain selector for KumoMTA = no correlation fingerprint). <b>DMARC</b> — _dmarc TXT v=DMARC1. <b>link. CNAME</b> — link.&lt;domain&gt; must CNAME the worker ingest host (D-097) and the worker verifies it + HTTPS /healthz. <b>Mailgun state</b> — active = verified in Mailgun (needs MAILGUN_API_KEY repo secret, else add the domain in Mailgun manually).
+</div></details></div>
+<div class="card" style="margin-top:14px"><h2>Server-wise (per KumoMTA box)</h2><div style="overflow-x:auto"><table id="servertable"><thead><tr><th>Server</th><th>IP</th><th>PTR</th><th>FCrDNS</th><th>Blocklists</th><th>Port 25</th><th>Portals</th></tr></thead><tbody></tbody></table></div>
+<details><summary>Day-0 Keep-or-Kill rule (before ANY warming)</summary><div class="small" style="margin-top:8px">
+KEEP only if: 0 blocker RBLs · Cisco Talos Neutral/Good · port 25 open to Gmail AND Microsoft · &lt;3/12 dirty /24 neighbors. Any Spamhaus/Barracuda/Talos-Poor/SNDS S3140 hit on day 0 → swap the IP, never warm it. Portal links: <a href="https://check.spamhaus.org/" target="_blank">Spamhaus</a> · <a href="https://multirbl.valli.org/" target="_blank">MultiRBL</a> · <a href="https://talosintelligence.com/reputation_center" target="_blank">Talos</a> · <a href="https://sendersupport.olc.protection.outlook.com/snds/" target="_blank">SNDS</a>. Full procedure: <span class="mono">docs/KUMO-SERVER-PREFLIGHT.md</span>.
+</div></details></div>
+<div class="card" style="margin-top:14px"><h2>Tracking-wise</h2><table><tbody>
+<tr><td>link.&lt;domain&gt; CNAME → worker ingest host (D-097)</td><td id="tk-link"></td></tr>
+<tr><td>Worker ingest /healthz reachable</td><td id="tk-healthz"></td></tr>
+<tr><td>Deep2K per-workspace key set (D-147 — no key = pings refused)</td><td id="tk-deep2k"></td></tr>
+<tr><td>RFC 8058 one-click unsubscribe headers on templates</td><td id="tk-8058"></td></tr>
+<tr><td>Zoho reply forwarding + ZOHO_REPLY_DOMAINS (D-150, optional)</td><td id="tk-zoho"></td></tr>
+</tbody></table></div>
+</section>
+
+<section><h3 class="sec">🔌 Provider readiness — Instantly / KumoMTA / Mailgun / SES</h3><div class="card"><div style="overflow-x:auto"><table id="provtable"><thead><tr><th>Provider</th><th>Auto-check</th><th>Detail</th><th>What "ready" means</th></tr></thead><tbody></tbody></table></div></div></section>
+
+<section><h3 class="sec">✅ Full readiness checklist <small>huge list — ticks saved in this browser; progress bar per section</small></h3><div id="bigchecklist"></div></section>
+
+<section><h3 class="sec">🤝 Developer handoff <small>full file: docs/DEVELOPER-HANDOFF-DEC2026.md</small></h3><div class="card" id="handoff"></div></section>
+
+<section><h3 class="sec">🛠️ Session log — everything fixed, with dates & timestamps</h3><div class="card" id="sessionlog"></div></section>
+
+<section><h3 class="sec">📡 Auto activity feed — latest commits in the MailOps repo <small>refreshed every 6h by the bot</small></h3><div class="card" id="activity"></div></section>
+
+<footer>Auto-update chain: GitHub Actions (<span class="mono">refresh.yml</span>, every 6h) → <span class="mono">scripts/refresh.mjs</span> re-checks DNS/blocklists/provider APIs + pulls MailOps commits, CI runs and the docs/TASKS.md ledger → commits <span class="mono">site/data/status.json</span> → Render auto-deploys this page. Browser DNS checks run live on every page load. Add domains/servers by editing <span class="mono">config/fleet.json</span>. Repo: rosicjacob-sys/mailops-progress-dashboard · MailOps: rosicjacob-sys/037-EMAIL-MARKETING · Built 2026-12-06.</footer>
+<script>
+const DO_NOW = [
+ {p:1,t:"Deploy this dashboard on Render (free) — 60 seconds",d:"Render → New + → Blueprint → pick repo rosicjacob-sys/mailops-progress-dashboard → Apply. Static = $0. Auto-deploys on every bot commit."},
+ {p:1,t:"Buy 4× KumoMTA VPS (4–6 vCPU / 8 GB, port 25 open, rDNS panel)",d:"Contabo / OVH US (us.ovhcloud.com) / OVH CA Beauharnois / BuyVM / RackNerd. 1 clean IPv4 each. Spec + gotchas: docs/KUMO-SERVER-PREFLIGHT.md §1."},
+ {p:1,t:"Run the 5-step IP pre-flight on EVERY new IP before warming",d:"check-ip-rep.mjs → Spamhaus/MultiRBL/Talos/SNDS portals → port-25 probe (Gmail + Microsoft) → PTR mta1.<domain> round-trip → mail-tester 10/10 + seed inboxes. Keep-or-Kill: 0 blockers, Talos Neutral/Good, port 25 both OK, <3/12 dirty neighbors."},
+ {p:1,t:"Set PTR + Cloudflare A record (mta1.<domain>) per server",d:"Cloudflare A record FIRST, then provider rDNS panel. Verify with dig -x. MailOps requires PTR == KumoMTA ehlo_domain."},
+ {p:1,t:"Pick & connect plans: Instantly Hypergrowth + Mailgun + GlockApps Essential + MillionVerifier",d:"Warmup gates + placement tests read Instantly data; Mailgun = managed secondary lane (D-151); GlockApps covers KumoMTA/SES placement (D-132); MillionVerifier verifies the 800k list (D-127)."},
+ {p:1,t:"Paste keys: INSTANTLY_API_KEY, MAILGUN_* (API key + webhook signing key), MillionVerifier, optional SPAMHAUS_DQS_KEY",d:"MailOps Providers page (encrypted — CREDENTIALS_ENCRYPTION_KEY must be set on BOTH Render services). Also set Mailgun/Instantly keys as secrets on THIS dashboard repo for auto-checks. Switch each provider Test → Live when ready (Test = 30/day)."},
+ {p:1,t:"Add each KumoMTA server in MailOps + kumo:ip-add + 3× kumo:sender-add --daily-limit 50",d:"Stage-1 ≈ 150/day per server = the sum of sender limits; --daily-cap 500 is the IP ceiling; core RAMP_BY_DAY governs per-inbox warmup. Paste the log-hook snippet; Test connection; resume lane."},
+ {p:1,t:"Start warmup campaigns on EVERY inbox/domain the SAME DAY",d:"Parallel warmup is the only honest speed-up. 21-day minimum gate. Never switch warmup off afterwards."},
+ {p:2,t:"One-afternoon SMOKE session: the ~24 *-SMOKE ledger items",d:"Open each page as admin on the live dashboard, log dated facts in docs/DECISIONS.md. Clears ~15 investor features to 'verified live'."},
+ {p:2,t:"Fix V2-BASELINE-9 (9 Windows test failures) — first dev task",d:"Un-blocks validation of Zoho intake, Mailgun paused-DNS, Mailgun move. CI on Linux is now running — if green there, failures are Windows-specific."},
+ {p:2,t:"Import the 800k list + MillionVerifier pass + build groups",d:"SHA-256-idempotent, resumable, 6-bucket classification. 1M rows ≈ 10 min (D-126)."},
+ {p:2,t:"Reply 'approved' to the A80/C20 split (D-058) — one line from you",d:"Unlocks packages/scale-mail stratified split (investor F086)."},
+ {p:3,t:"First campaigns: small list → Test recipients → approve → ramp",d:"Approvals queue daily during ramp. Full 800k pace ~weeks 4–8."},
+ {p:3,t:"Weekly rhythm: /approvals, Health red counts, placement trends, SNDS/Talos spot-checks, Costs",d:"Lifetime budget warns only (D-130). Per-client workspace review (D-143)."}
+];
+const KNOW = [
+ {p:1,t:"Platform ≈75% built — 6,412 tests green — but NOTHING is verified live",d:"~24 features wait on a browser smoke session; 3 features are validation-blocked by 9 Windows test failures. Volume sent so far: zero."},
+ {p:1,t:"Warmup is the long pole: 800k/month slips a month for every week warmup isn't started",d:"21-day minimum per inbox (gate 1), ≥95% warmup inbox rate over 7d (gate 2), ≥80% placement (gate 3). Start day 0, maximum parallelism."},
+ {p:1,t:"800k/month = 26.7k/day (or ~36k/day Mon–Fri)",d:"Instantly arm carries base volume (300–600 warmed inboxes ≈ 10–30k/day). KumoMTA: 4 servers ≈ 3.6–7.2k/day (110–215k/month) + per-client isolation. SES = elastic overflow."},
+ {p:2,t:"Investor grade: ≈80 features live · ≈15 need your setup · ≈10 partly · 13 descoped · 0 missing",d:"Full grading: docs/INVESTOR-PROMISES-STATUS.md. Honest gaps: no 700-Gmail panel, jitter/weekday-weights off on Instantly path, no resume button for complaint-paused domains, 100+ RBL cross-check unbuilt."},
+ {p:2,t:"Two ramp systems — never mix them",d:"KumoFleet 5-stage server ramp (Stage 1 = 150/day per NEW server/IP) vs MailOps RAMP_BY_DAY (5→50/day per inbox, owner-pinned law D-026). Reconciliation: docs/KUMO-SERVER-PREFLIGHT.md §4."},
+ {p:2,t:"The working copy sits on an SMB mount that loses files and breaks pnpm install",d:"It already ate the KumoFleet build (restored to github.com/rosicjacob-sys/025-emailinstantlyBH). Devs should clone to a local disk."},
+ {p:3,t:"Where everything lives",d:"Ledger: docs/TASKS.md (law). Decisions: docs/DECISIONS.md (D-001…D-152). Old handoff site: mailops-dev-handoff.onrender.com. Feature guide PDF: repo root. Golden rule: no images in any workflow."}
+];
+const CHECKLIST = [
+ {sec:"Buying & DNS",items:["4× VPS bought (4–6 vCPU/8GB, port 25 open, rDNS panel access)","1 clean IPv4 per server; replacement IP requested if day-0 kill","Cloudflare A record mta1.<domain> per server IP","PTR set to mta1.<domain> and round-trips (dig -x)","Sending domains bought/assigned (1–3 per client company)","link.<domain> CNAME → worker ingest host (D-097)"]},
+ {sec:"Per-server pre-flight (before ANY warmup)",items:["check-ip-rep.mjs: 0 blocker RBLs, <3/12 dirty /24 neighbors","Spamhaus web lookup 100% clean","MultiRBL: no Spamhaus/Barracuda/SpamCop/Invaluement/Abusix hits (ignore UCEPROTECT L3)","Cisco Talos Neutral or Good","Microsoft SNDS enrolled, no S3140/S3150","Port 25 open to Gmail AND Microsoft from the box","mail-tester.com 10/10","Fresh Gmail + Outlook seed: SPF/DKIM/DMARC PASS, TLS, Inbox placement","Verdict logged in docs/DECISIONS.md (T1-KUMO-IP-PREFLIGHT)"]},
+ {sec:"KumoMTA server setup",items:["kumomta installed (Rocky 9 / Ubuntu 22.04, official package)","init.lua: inject listener loopback or private+TLS+Basic auth","sources.toml + queues.toml per IP (pool warm-a)","Per-domain DKIM selector in dkim_data.toml (own selector per domain)","Log hook → MailOps /api/kumo/logs with secret header","SPF includes the KumoMTA IPs; bounce MX reaches KumoMTA","FBL registered with log_arf = LogThenDrop","IPv6 outbound disabled unless PTR'd","Added in MailOps Sending → servers + Test connection + resume"]},
+ {sec:"Providers & keys",items:["Instantly Hypergrowth workspace + API key in MailOps","Mailgun plan + every sending domain verified in Mailgun","MAILGUN_API_KEY + MAILGUN_WEBHOOK_SIGNING_KEY in Providers page","GlockApps account + key (D-132)","MillionVerifier key (D-127)","Google Postmaster OAuth + domains verified (D-128)","DMARC reports → Google Group mailbox (D-128)","Spamhaus DQS key (optional, cloud IPs)","CREDENTIALS_ENCRYPTION_KEY set on BOTH Render services","Each provider switched Test → Live when ready"]},
+ {sec:"Tracking",items:["link.<domain> CNAME + worker /healthz verified (Check now, D-097)","Deep2K per-workspace key set (D-147)","Templates carry RFC 8058 one-click unsubscribe","Zoho mailbox + forwarding + ZOHO_REPLY_DOMAINS (optional, D-150)","t./u. CNAMEs where the Brand Hub DNS card shows them"]},
+ {sec:"Warmup & volume",items:["Warmup campaigns started on every inbox (same day)","Gate 1: day 21+ reached per inbox","Gate 2: warmup inbox rate ≥95% over 7d","Gate 3: placement ≥80% (weekly tests D-128 + GlockApps)","Complaints <0.1%, hard bounces ≈<2%, Health tab no red","Stage-1 150/day/server honored; raise only while placement stays green"]},
+ {sec:"List & campaigns (800k program)",items:["800k CSV imported (6-bucket classification reviewed)","MillionVerifier pass done on the list","A80/C20 split signed off (D-058)","First campaign on a small real list approved via /approvals","Funnel expectations reviewed (Pool Schedule page)"]},
+ {sec:"Hygiene",items:["SMOKE session done (~24 items) logged in DECISIONS.md","V2-BASELINE-9 fixed (pnpm verify exit 0 on Windows)","GitHub Actions CI green on main","Local clone(s) updated; dev works on a LOCAL disk, not the SMB mount"]}
+];
+const SESSION_LOG = [
+ {d:"2026-12-06 ~09:00Z",t:"Repo hub identified; local clone fast-forwarded 343 commits (Oct 27 → 43387f25, origin/main Dec 3)"},
+ {d:"2026-12-06 ~09:20Z",t:"Investor lists fetched & archived: docs/investor/ (F001–F118 tracker + feature guide), graded in docs/INVESTOR-PROMISES-STATUS.md (≈80 live / ≈15 setup / ≈10 partly / 13 descoped / 0 missing)"},
+ {d:"2026-12-06 ~09:40Z",t:"KumoMTA playbook (Google Doc) absorbed → docs/KUMO-SERVER-PREFLIGHT.md committed: 5-step IP verification, Keep-or-Kill, ramp reconciliation (KumoFleet 150/day server ramp vs RAMP_BY_DAY inbox law), KumoFleet Lua invariants preserved"},
+ {d:"2026-12-06 ~10:00Z",t:"KumoFleet SMB file-loss confirmed → survivors committed to new private repo github.com/rosicjacob-sys/025-emailinstantlyBH (AGENTS.md + check-ip-rep.mjs)"},
+ {d:"2026-12-06 ~10:15Z",t:"Ledger updated: T1-KUMO-IP-PREFLIGHT, V2-BASELINE-9, V2-CI-GATE, V2-OPS-RESUME-1 · Decision D-152 recorded · deploy README gained the KumoFleet Lua invariants"},
+ {d:"2026-12-06 ~10:30Z",t:"First GitHub Actions CI ever added (.github/workflows/ci.yml) — first runs launched on PR #68 + main push"},
+ {d:"2026-12-06 ~10:37Z",t:"PR #68 opened and merged (4d46946a): owner action plan, developer handoff, investor grading, pre-flight doc, CI gate"},
+ {d:"2026-12-06 ~10:45Z",t:"SMB mount broke pnpm install (EISDIR symlink) → documented in the handoff; clean reinstall finishing in background; node 22.14/pnpm 9.15.9 verified"},
+ {d:"2026-12-06 ~11:00Z",t:"This dashboard built: auto-refresh bot (6h cron) + live browser DNS checks + readiness checklist + provider/tracking/server matrices"}
+];
+const $=(s)=>document.querySelector(s);const esc=(s)=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const badge=(s)=>{const m={ok:["b-ok","PASS"],clean:["b-ok","CLEAN"],"google-mx":["b-info","Google MX"],"google-spf":["b-info","Google SPF"],missing:["b-bad","MISSING"],fail:["b-bad","FAIL"],LISTED:["b-bad","LISTED"],warn:["b-warn","WARN"],unreliable:["b-warn","UNRELIABLE"],set:["b-warn","SET PTR"],planned:["b-mut","PLANNED"],manual:["b-mut","MANUAL"],unknown:["b-mut","UNKNOWN"],setup:["b-pur","SETUP NEEDED"],error:["b-bad","ERROR"],"not-in-account":["b-warn","NOT IN MAILGUN"],active:["b-ok","ACTIVE"],partial:["b-warn","PARTIAL"]};const e=m[s]||["b-mut",s];return `<span class="badge ${e[0]}">${esc(e[1])}</span>`};
+function renderPriority(el,arr){el.innerHTML=arr.map((x,i)=>`<div class="prio"><div class="pn p${x.p}">${x.p}</div><div><div class="t">${esc(x.t)}</div><div class="d">${esc(x.d)}</div></div></div>`).join("")}
+renderPriority($("#donow"),DO_NOW);renderPriority($("#know"),KNOW);
+$("#sessionlog").innerHTML=SESSION_LOG.map(x=>`<div class="prio"><div class="pn p2" style="min-width:auto;padding:2px 8px">📅</div><div><div class="t">${esc(x.t)}</div><div class="d mono">${esc(x.d)}</div></div></div>`).join("");
+$("#handoff").innerHTML=`<div class="prio"><div><div class="t">Read first (in order)</div><div class="d">README.md → docs/RIGOR.md → last 20 entries of docs/DECISIONS.md (D-126…D-152) → docs/DEVELOPER-HANDOFF-DEC2026.md (state snapshot, first engineering tasks, conventions, SMB gotcha) → docs/TASKS.md (ledger: nothing ships without a done-when clause).</div></div></div>
+<div class="prio"><div><div class="t">First engineering tasks, priority order</div><div class="d">1) V2-BASELINE-9 — fix the 9 Windows test failures (un-blocks Zoho intake, Mailgun paused-DNS, Mailgun move) · 2) V2-OPS-RESUME-1 — Ops-page resume control for complaint-paused domains · 3) Zoho rollout (live creds, ZOHO_REPLY_DOMAINS, e2e reply test) · 4) GlockApps adapter checks (D-132) · 5) small TODO batch (SendGrid custom selector, KumoMTA bounce-MX, ESP reply Message-ID, reply queue, sticky-sender notes) · 6) OQ-3 brand templates when the owner's staff delivers.</div></div></div>
+<div class="prio"><div><div class="t">Conventions you must not break</div><div class="d">Ledger is law (every task = ID + done-when + tests) · verify external claims against primary sources and log them in DECISIONS.md · breakers only slow down · suppression global + append-only · no contact data in git · new env vars land in apps/worker/deploy/README.md same commit · protect main (merging auto-deploys AND can run code on the owner's PC) · golden rule: no images.</div></div></div>`;
+// checklist with localStorage
+const LS="mailops-checklist-v1";const saved=JSON.parse(localStorage.getItem(LS)||"{}");
+const key=(sec,i)=>sec+"::"+i;
+function renderChecklist(){const box=$("#bigchecklist");box.innerHTML=CHECKLIST.map(g=>{const done=g.items.filter((it,i)=>saved[key(g.sec,i)]).length;return `<div class="card" style="margin-bottom:12px"><h2>${esc(g.sec)} <span class="small" style="margin-left:auto">${done}/${g.items.length}</span></h2><div class="bar"><i style="width:${(done/g.items.length)*100}%"></i></div>${g.items.map((it,i)=>`<label class="chk ${saved[key(g.sec,i)]?"done":""}"><input type="checkbox" data-k="${esc(key(g.sec,i))}" ${saved[key(g.sec,i)]?"checked":""}><span><span class="t">${esc(it)}</span></span></label>`).join("")}</div>`}).join("");
+box.querySelectorAll("input[type=checkbox]").forEach(cb=>cb.addEventListener("change",()=>{saved[cb.dataset.k]=cb.checked;localStorage.setItem(LS,JSON.stringify(saved));renderChecklist();renderReady()}))}
+let total=0,done=0;CHECKLIST.forEach(g=>{total+=g.items.length;g.items.forEach((it,i)=>{if(saved[key(g.sec,i)])done++})});
+function renderReady(){$("#readypct").textContent=Math.round(done/total*100)+"% of checklist ("+done+"/"+total+")"}
+renderChecklist();renderReady();
+const $=(s)=>document.querySelector(s);const esc=(s)=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function doh(name,type){try{const r=await fetch(`https://dns.google/resolve?name=${encodeURIComponent(name)}&type=${type}`);const d=await r.json();return (d.Answer||[]).map(a=>String(a.data).replace(/^"|"$/g,""))}catch{return[]}}
+const revIp=(ip)=>ip.split(".").reverse().join(".");
+async function liveDomainCheck(dm){const out={};
+ const mx=await doh(dm,"MX");out.mx=mx.length?(mx.some(x=>/google\.com/.test(x))?"google-mx":"ok"):"missing";
+ const txt=await doh(dm,"TXT");const spf=txt.find(x=>x.startsWith("v=spf1"));out.spf=spf?(spf.includes("include:_spf.google.com")?"google-spf":"ok"):"missing";
+ const dm2=await doh(`_dmarc.${dm}`,"TXT");out.dmarc=dm2.some(x=>x.startsWith("v=DMARC1"))?"ok":"missing";
+ const link=await doh(`link.${dm}`,"CNAME");out.link=link.length?"ok":"missing";
+ return out}
+async function liveServerCheck(ip,zones){if(!ip)return null;const out={};
+ const ptr=await doh(`${revIp(ip)}.in-addr.arpa`,"PTR");out.ptr=ptr.length?"ok":"missing";
+ for(const z of zones){const a=await doh(`${revIp(ip)}.${z.zone}`,"A");const refused=a.some(x=>x.startsWith("127.255.255."));out[z.name]=refused?"unreliable":(a.length?(z.severity==="BLOCKER"?"LISTED":"warn"):"clean")}
+ return out}
+let STATUS=null;try{STATUS=await (await fetch("./data/status.json",{cache:"no-store"})).json()}catch{}
+if(STATUS){$("#generated").textContent=new Date(STATUS.generatedAt).toUTCString();
+ const f=STATUS.mailopsFacts||{};$("#k-decision").textContent=f.latestDecision||"(repo token not set)";
+ $("#k-open").textContent=f.ledger?String(f.ledger.open):"—";$("#k-openbar").style.width=f.ledger?Math.round(f.ledger.done/(f.ledger.done+f.ledger.open)*100)+"%":"0%";
+ $("#k-opennote").textContent=f.ledger?`${f.ledger.done} done · open: ${(f.ledger.openItems||[]).slice(0,4).join(" · ")}…`:"set MAILOPS_TOKEN secret to read the ledger";
+ if(f.commits&&f.commits[0])$("#mainsha").textContent=f.commits[0].sha+" "+f.commits[0].date.slice(0,10);
+ $("#activity").innerHTML=(f.commits||[]).map(c=>`<div class="prio"><div class="pn p3 mono" style="min-width:auto;padding:2px 8px">${esc(c.sha)}</div><div><div class="t" style="font-size:13px">${esc(c.msg)}</div><div class="d mono">${esc(c.date)}</div></div></div>`).join("")||'<div class="small">no data yet</div>';
+ if(f.ci&&f.ci.length){const r=f.ci[0];$("#alertbox").insertAdjacentHTML("beforeend",`<div class="alert ${r.conclusion==="failure"?"al-bad":r.conclusion==="success"?"al-ok":"al-warn"}">CI on MailOps main: <b>${esc(r.conclusion||r.status)}</b> (${esc(String(r.date||""))}) — <a href="${esc(r.url||"#")}" target="_blank">open run</a></div>`)}
+ if(f.ledger&&f.ledger.open>40)$("#alertbox").insertAdjacentHTML("beforeend",`<div class="alert al-warn">${f.ledger.open} open items in the MailOps ledger — the DO NOW list clears the owner-blocked ones first.</div>`)}
+$("#alertbox").insertAdjacentHTML("afterbegin",`<div class="alert al-bad">Volume = 0: no KumoMTA server added, no Mailgun lane, no Instantly workspace connected. Buy → pre-flight → add → warmup (the DO NOW list, in order).</div>`);
+$("#loaded").textContent=new Date().toUTCString();
+const CFG={domains:[{domain:"lexarpephq.com",brand:"LEXARCANADA"},{domain:"lexarpepnational.com",brand:"LEXARCANADA"},{domain:"lexarpepresearch.com",brand:"LEXARCANADA"}],servers:[{name:"mta1",ip:""},{name:"mta2",ip:""},{name:"mta3",ip:""},{name:"mta4",ip:""}],zones:[{name:"Spamhaus ZEN",zone:"zen.spamhaus.org",severity:"BLOCKER"},{name:"Barracuda",zone:"b.barracudacentral.org",severity:"BLOCKER"},{name:"SpamCop",zone:"bl.spamcop.net",severity:"BLOCKER"},{name:"UCEPROTECT L1",zone:"dnsbl-1.uceprotect.net",severity:"WARN"}]};
+(async()=>{const tb=$("#domaintable tbody");tb.innerHTML="";
+ for(const d of CFG.domains){const mg=STATUS&&STATUS.providers&&STATUS.providers.mailgun&&STATUS.providers.mailgun.states?STATUS.providers.mailgun.states[d.domain]:null;
+  tb.insertAdjacentHTML("beforeend",`<tr><td class="mono">${esc(d.domain)}</td><td>${esc(d.brand)}</td><td id="c-mx-${d.domain}">…</td><td id="c-spf-${d.domain}">…</td><td id="c-dkim-${d.domain}">…</td><td id="c-dmarc-${d.domain}">…</td><td id="c-link-${d.domain}">…</td><td>${mg?badge(mg):badge("setup")}</td></tr>`);
+  const r=await liveDomainCheck(d.domain);
+  $("#c-mx-"+d.domain).innerHTML=badge(r.mx);$("#c-spf-"+d.domain).innerHTML=badge(r.spf);$("#c-dkim-"+d.domain).innerHTML=badge("manual")+'<span class="small"> set selector in fleet.json</span>';$("#c-dmarc-"+d.domain).innerHTML=badge(r.dmarc);$("#c-link-"+d.domain).innerHTML=badge(r.link)}
+ const st=$("#servertable tbody");st.innerHTML="";
+ for(const s of CFG.servers){st.insertAdjacentHTML("beforeend",`<tr><td>${esc(s.name)}</td><td class="mono">${s.ip?esc(s.ip):"—"}</td><td id="sv-ptr-${s.name}">${s.ip?"…":badge("planned")}</td><td id="sv-bl-${s.name}">${s.ip?"…":"—"}</td><td>${badge("manual")}</td><td><a href="https://check.spamhaus.org/" target="_blank">Spamhaus</a> · <a href="https://talosintelligence.com/reputation_center" target="_blank">Talos</a> · <a href="https://sendersupport.olc.protection.outlook.com/snds/" target="_blank">SNDS</a></td></tr>`);
+  if(s.ip){const r=await liveServerCheck(s.ip,CFG.zones);$("#sv-ptr-"+s.name).innerHTML=badge(r.ptr);$("#sv-bl-"+s.name).innerHTML=CFG.zones.map(zz=>`${esc(zz.name)} ${badge(r[zz.name])}`).join("<br>")}}
+ const provs=STATUS&&STATUS.providers?STATUS.providers:{};
+ const rows=[["Instantly.ai",provs.instantly,"Hypergrowth workspace connected; warmup network running; weekly placement tests (D-128)"],["KumoMTA",provs.kumo,"Servers added in Sending; log hook pasted; kumo:ip-add + senders; lane resumed"],["Mailgun",provs.mailgun,"Plan active; every sending domain verified active; webhook signing key set"],["Amazon SES",provs.ses,"Optional overflow arm; production quota requested"]];
+ $("#provtable tbody").innerHTML=rows.map(([n,v,ready])=>`<tr><td><b>${esc(n)}</b></td><td>${badge(v?v.status:"setup")}</td><td class="small">${esc((v&&(v.detail||""))||"")}</td><td class="small">${esc(ready)}</td></tr>`).join("");
+ const link0=await doh("link.lexarpephq.com","CNAME");$("#tk-link").innerHTML=badge(link0.length?"ok":"missing")+' <span class="small">shown for lexarpephq.com — every domain has its own</span>';
+ $("#tk-healthz").innerHTML=badge("manual")+' <span class="small">curl https://&lt;worker-host&gt;/healthz after deploy</span>';
+ $("#tk-deep2k").innerHTML=badge("manual")+' <span class="small">Settings → website-visits key window (D-147)</span>';
+ $("#tk-8058").innerHTML=badge("manual")+' <span class="small">template linter enforces it; check a live template</span>';
+ $("#tk-zoho").innerHTML=badge("manual")+' <span class="small">optional: docs/ZOHO_REPLY_INTAKE.md</span>';
+})();
+</script>
+</div>
+</body>
+</html>

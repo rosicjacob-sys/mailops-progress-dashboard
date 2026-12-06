@@ -1,0 +1,30 @@
+{
+  "ingestCnameTarget": "",
+  "repos": {
+    "mailops": "rosicjacob-sys/037-EMAIL-MARKETING"
+  },
+  "servers": [
+    { "name": "mta1", "ip": "", "ptr": "", "provider": "contabo/ovh/buyvm", "status": "planned", "notes": "Buy 4-6 vCPU / 8 GB, port 25 open, rDNS panel. Run docs/KUMO-SERVER-PREFLIGHT.md 5 steps BEFORE warming." },
+    { "name": "mta2", "ip": "", "ptr": "", "provider": "planned", "status": "planned", "notes": "" },
+    { "name": "mta3", "ip": "", "ptr": "", "provider": "planned", "status": "planned", "notes": "" },
+    { "name": "mta4", "ip": "", "ptr": "", "provider": "planned", "status": "planned", "notes": "spare / client isolation" }
+  ],
+  "domains": [
+    { "domain": "lexarpephq.com",     "brand": "LEXARCANADA", "dkimSelector": "", "kumoServer": "", "mailgun": true },
+    { "domain": "lexarpepnational.com","brand": "LEXARCANADA", "dkimSelector": "", "kumoServer": "", "mailgun": true },
+    { "domain": "lexarpepresearch.com","brand": "LEXARCANADA", "dkimSelector": "", "kumoServer": "", "mailgun": true }
+  ],
+  "blocklistZones": [
+    { "name": "Spamhaus ZEN", "zone": "zen.spamhaus.org", "severity": "BLOCKER" },
+    { "name": "Barracuda BRBL", "zone": "b.barracudacentral.org", "severity": "BLOCKER" },
+    { "name": "SpamCop", "zone": "bl.spamcop.net", "severity": "BLOCKER" },
+    { "name": "SpamRATS", "zone": "all.spamrats.com", "severity": "BLOCKER" },
+    { "name": "UCEPROTECT L1", "zone": "dnsbl-1.uceprotect.net", "severity": "WARN" }
+  ],
+  "providers": {
+    "instantly": { "label": "Instantly.ai", "secret": "INSTANTLY_API_KEY", "why": "Warmup network + placement tests (gates 1-2 read Instantly data)" },
+    "mailgun":   { "label": "Mailgun", "secret": "MAILGUN_API_KEY", "why": "Managed secondary lane + Zoho reply path (D-151)" },
+    "kumo":      { "label": "KumoMTA (self-hosted)", "secret": null, "why": "Owned-IP direct lane, 1 server + 1 IPv4 per client" },
+    "ses":       { "label": "Amazon SES", "secret": null, "why": "Elastic overflow ($0.10/1k)" }
+  }
+}
