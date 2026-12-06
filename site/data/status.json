@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:06:38.008Z",
+  "generatedAt": "2026-12-06T16:10:46.186Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -151,11 +151,142 @@
   },
   "mailopsFacts": {
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
-    "commits": [],
-    "ci": [],
-    "ledger": null,
-    "latestDecision": null,
-    "reachable": false,
-    "error": "404 Not Found"
+    "commits": [
+      {
+        "sha": "4d46946a",
+        "date": "2026-12-06T15:39:46Z",
+        "msg": "Merge pull request #68 from rosicjacob-sys/owner/reset-session-docs"
+      },
+      {
+        "sha": "28756b74",
+        "date": "2026-12-06T15:37:00Z",
+        "msg": "D-152: owner reset session — KumoMTA pre-flight, investor grading, owner plan, dev handoff, CI gate"
+      },
+      {
+        "sha": "43387f25",
+        "date": "2026-12-03T14:46:42Z",
+        "msg": "Merge pull request #67: safely move restored Brevo senders to Mailgun"
+      },
+      {
+        "sha": "f848c5d1",
+        "date": "2026-12-03T14:45:23Z",
+        "msg": "V2-DOMAIN-MAILGUN-MOVE: safely migrate restored Brevo senders to Mailgun"
+      },
+      {
+        "sha": "4c50891d",
+        "date": "2026-12-03T12:23:39Z",
+        "msg": "Merge pull request #66: collect direct-lane replies from Zoho"
+      },
+      {
+        "sha": "08d64380",
+        "date": "2026-12-02T05:30:36Z",
+        "msg": "V2-ZOHO-REPLY-INTAKE: collect direct-lane replies from Zoho"
+      },
+      {
+        "sha": "3202b7d4",
+        "date": "2026-12-01T06:22:01Z",
+        "msg": "Merge pull request #65 from rosicjacob-sys/jjappss/dazzling-hopper-0e7he7"
+      },
+      {
+        "sha": "55c0c52a",
+        "date": "2026-12-01T05:54:04Z",
+        "msg": "DNS: a domain on a KumoMTA server shows and is checked against KumoMTA's records, not Google's (D-149)"
+      },
+      {
+        "sha": "9e6a84da",
+        "date": "2026-11-30T09:04:43Z",
+        "msg": "Merge pull request #64 from rosicjacob-sys/jjappss/dazzling-hopper-0e7he7"
+      },
+      {
+        "sha": "7e215212",
+        "date": "2026-11-29T17:15:27Z",
+        "msg": "Tests: anchor date-sensitive fixtures to each suite's fixed clock"
+      },
+      {
+        "sha": "16d7061f",
+        "date": "2026-11-29T15:20:40Z",
+        "msg": "Merge pull request #63 from rosicjacob-sys/jjappss/dazzling-hopper-0e7he7"
+      },
+      {
+        "sha": "01ec4965",
+        "date": "2026-11-29T07:34:32Z",
+        "msg": "Tests: anchor two date-sensitive tests to their fixed clock"
+      }
+    ],
+    "ci": [
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-06T15:39:49Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/47668287744"
+      },
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-06T15:39:01Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/47668210748"
+      }
+    ],
+    "ledger": {
+      "open": 51,
+      "done": 149,
+      "openItems": [
+        "V2-ZOHO-REPLY-INTAKE",
+        "V2-MAILGUN-PAUSED-DNS",
+        "OPS-RENDER",
+        "T1-ESP-DEFER-HOL",
+        "T1-BRANDINIT-SELF-DKIM",
+        "T1-PLACEMENT-DISPLAYNAME",
+        "V2-SENDING-SMOKE",
+        "V2-LINK-HOST-SMOKE",
+        "T1-POOL-TRIAGE-LINKHOST",
+        "T1-BRANDINIT-LINK-CNAME",
+        "V2-GET-STARTED-SMOKE",
+        "V2-STICKY-SENDERS-SMOKE",
+        "T1-STICKY-SEEDING-HOLD",
+        "T1-STICKY-CAMPAIGN-NOTE",
+        "V2-DNS-PROVIDERS-SMOKE",
+        "T1-DNS-SWEEP-PROVIDERS-SMOKE",
+        "V2-DIRECT-REPLIES-SMOKE",
+        "V2-DNS-RESEND-FORGE-SMOKE",
+        "V2-NAV-SIMPLE-SMOKE",
+        "T1-DNS-SENDGRID-CUSTOM-SELECTOR",
+        "T1-KUMO-REPLY-MX",
+        "T1-ESP-REPLY-MESSAGE-ID",
+        "T1-REPLY-INTAKE-QUEUE",
+        "V2-STAFF-WARMUP-SMOKE",
+        "V2-UI-CLEANUP-1-SMOKE",
+        "V2-UI-RESIZE-1-SMOKE",
+        "V2-UI-WORKFLOW-1-SMOKE",
+        "V2-UI-POLISH-1-SMOKE",
+        "V2-UI-DS-1-SMOKE",
+        "V2-SEND-SAFETY-1-SMOKE",
+        "V2-READONLY-API-1-SMOKE",
+        "V2-DOMAIN-STATUS-1-SMOKE",
+        "V2-INBOX-1-SMOKE",
+        "V2-WORKFLOW-1-SMOKE",
+        "V2-SETTINGS-MOVE-1-SMOKE",
+        "V2-INSTANTLY-1-SMOKE",
+        "V2-CLEANUP-1-SMOKE",
+        "OQ-3",
+        "V2-MONITORING-1-SMOKE",
+        "V2-LEAD-VERIFY-1-SMOKE",
+        "V2-WARMUP-CAMPAIGNS-1-SMOKE",
+        "V2-KUMO-SERVERS-1-SMOKE",
+        "V2-AB-TESTS-1-SMOKE",
+        "V2-GLOCKAPPS-1-SMOKE",
+        "V2-MAILGUN-LANE-1-SMOKE",
+        "V2-MULTI-ACCOUNTS-1-SMOKE",
+        "V2-DOMAIN-MAILGUN-MOVE",
+        "T1-KUMO-IP-PREFLIGHT",
+        "V2-BASELINE-9",
+        "V2-CI-GATE",
+        "V2-OPS-RESUME-1"
+      ]
+    },
+    "latestDecision": "## D-152 — Owner reset session: pre-flight doc, investor grading, handoff, CI (2026-12-06)",
+    "reachable": true
   }
 }
