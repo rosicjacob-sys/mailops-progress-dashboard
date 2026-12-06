@@ -1,10 +1,14 @@
 # MailOps Progress Dashboard
 
-Free-hosted (Render static) readiness command center for the MailOps program
-(`rosicjacob-sys/037-EMAIL-MARKETING`). One page that answers, in priority order:
-what you need to **know**, what you need to **do**, whether every domain/server/provider
-**check** passes (email-wise, server-wise, tracking-wise), what's **missing**, plus the
-developer handoff and a timestamped log of everything fixed.
+Free-hosted (Render static) **program command center** for the MailOps 800k program
+(`rosicjacob-sys/037-EMAIL-MARKETING`) — two pages in the AI-Ops roadmap visual language:
+
+- **`/` — Visual Roadmap**: the 6-phase program board (Buy → Verify → Connect → Warmup → 800k)
+  with owner/effort/status per item, the 8-week timeline, what-you-must-know, the investor
+  promise grade (F001–F118), the dated work log and the golden rules.
+- **`/command-center.html` — Readiness Command Center**: live email-wise / server-wise /
+  tracking-wise checks, provider readiness cards, the full readiness checklist (localStorage)
+  and the auto activity feed.
 
 ## Auto-updates (no asking required)
 
