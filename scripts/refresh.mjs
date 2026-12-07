@@ -87,8 +87,10 @@ async function repoFacts() {
     if (res.ok) {
       const text = await res.text();
       const lines = text.split("\n").filter((l) => l.startsWith("- ["));
-      const open = lines.filter((l) => l.startsWith("- [ ]") || l.startsWith("- [!]"));
-      out.ledger = { open: open.length, done: lines.length - open.length, openItems: open.map((l) => (l.match(/\*\*([^*]+)\*\*/) || [, l.slice(0, 60)])[1].slice(0, 70)) };
+      const isDone = (l) => /^- \[[xX]\]/.test(l);
+      // [ ] todo, [!] validation-blocked and [-] DOING are all still open per ledger law — only [x] is DONE.
+      const open = lines.filter((l) => !isDone(l));
+      out.ledger = { open: open.length, done: lines.filter(isDone).length, openItems: open.map((l) => (l.match(/\*\*([^*]+)\*\*/) || [, l.slice(0, 60)])[1].slice(0, 70)) };
       const d = await fetch(`https://raw.githubusercontent.com/${repo}/main/docs/DECISIONS.md`, { headers: authHeaders, signal: AbortSignal.timeout(20000) });
       if (d.ok) {
         const dt = await d.text();

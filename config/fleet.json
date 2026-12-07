@@ -1,5 +1,5 @@
 {
-  "ingestCnameTarget": "",
+  "ingestCnameTarget": "mailops-worker.onrender.com",
   "repos": {
     "mailops": "rosicjacob-sys/037-EMAIL-MARKETING"
   },
@@ -10,9 +10,9 @@
     { "name": "mta4", "ip": "", "ptr": "", "provider": "planned", "status": "planned", "notes": "spare / client isolation" }
   ],
   "domains": [
-    { "domain": "lexarpephq.com",     "brand": "LEXARCANADA", "dkimSelector": "", "kumoServer": "", "mailgun": true },
-    { "domain": "lexarpepnational.com","brand": "LEXARCANADA", "dkimSelector": "", "kumoServer": "", "mailgun": true },
-    { "domain": "lexarpepresearch.com","brand": "LEXARCANADA", "dkimSelector": "", "kumoServer": "", "mailgun": true }
+    { "domain": "lexarpephq.com",     "brand": "LEXARCANADA", "dkimSelector": "co4qqa", "kumoServer": "", "mailgun": true },
+    { "domain": "lexarpepnational.com","brand": "LEXARCANADA", "dkimSelector": "g4cb5z", "kumoServer": "", "mailgun": true },
+    { "domain": "lexarpepresearch.com","brand": "LEXARCANADA", "dkimSelector": "td54ew", "kumoServer": "", "mailgun": true }
   ],
   "blocklistZones": [
     { "name": "Spamhaus ZEN", "zone": "zen.spamhaus.org", "severity": "BLOCKER" },

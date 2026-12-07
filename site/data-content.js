@@ -31,7 +31,7 @@ window.MAILOPS_CONTENT.phases.push(
   {t:"MailOps → Sending: Add KumoMTA server, Test connection, paste log-hook snippet, resume lane",status:"todo",owner:"You",effort:"S"},
   {t:"kumo:ip-add <ip> --pool warm-a --daily-cap 500 --ptr mta1.<domain> · kumo:sender-add ×3 @ 50/day (Stage-1 = 150/day/server)",status:"todo",owner:"Dev",effort:"S"},
   {t:"Paste keys in Providers page: Instantly, Mailgun (API + webhook signing), MillionVerifier, GlockApps, Postmaster OAuth (D-128)",status:"todo",owner:"You",effort:"M",d:"CREDENTIALS_ENCRYPTION_KEY must be set on BOTH Render services first"},
-  {t:"Fix live DNS findings: lexarpephq.com root MX missing · lexarpepnational.com root SPF missing (caught by this dashboard)",status:"todo",owner:"You",effort:"S"},
+  {t:"Fix live DNS findings: lexarpephq.com root MX + link CNAME missing · lexarpepnational.com root SPF missing · DKIM unpublished on all 3 domains (caught by this dashboard)",status:"todo",owner:"You",effort:"S"},
   {t:"Switch each provider Test → Live when ready (Test mode = 30/day)",status:"todo",owner:"You",effort:"S"}]},
  {num:"P4",title:"WARMUP — start day 0, graduate by ~week 3",week:"Week 0–3 · the long pole",status:"todo",desc:"Every week warmup isn't started pushes 800k/month out by a month. Parallel warmup on EVERY inbox the same day is the only honest speed-up. Warmup never switches off (F014).",items:[
   {t:"Start warmup campaigns on every inbox/domain the same day",status:"todo",owner:"You",effort:"S"},
@@ -86,6 +86,8 @@ window.MAILOPS_CONTENT.sessionLog=[
  {d:"2026-12-06 ~10:45Z",t:"SMB mount broke pnpm install (EISDIR symlink) → documented in the handoff; clean reinstall run"},
  {d:"2026-12-06 ~11:00Z",t:"Dashboard built: 6h auto-refresh bot + live browser DNS checks + readiness checklist + provider/tracking/server matrices"},
  {d:"2026-12-06 ~17:50Z",t:"Deployed to Render FREE static via API (render CLI login → service created → publishPath fixed → live). First findings on the board: lexarpephq.com missing root MX · lexarpepnational.com missing root SPF · MailOps CI green on Linux (9 failures = Windows-only)"},
- {d:"2026-12-06 ~17:53Z",t:"Auto-update chain proven end-to-end: bot commit 44df6c1 → Render auto-redeploy (trigger=new_commit) in 13 seconds, no human action"}
+ {d:"2026-12-06 ~17:53Z",t:"Auto-update chain proven end-to-end: bot commit 44df6c1 → Render auto-redeploy (trigger=new_commit) in 13 seconds, no human action"},
+ {d:"2026-12-07 ~04:05Z",t:"First developer PR after handoff: #69 — D-153 show configured MailOps limits without claiming subscription limits (fix/mailgun-limit-display); CI gate PASS 24m41s; awaiting merge — the activity feed picks it up when it lands on main"},
+ {d:"2026-12-07 ~15:30Z",t:"Pre-share audit vs main 4d46946a: investor grade / work log / ledger verified current · fleet config completed (ingest target + D-034 derived DKIM selectors) · new live findings: DKIM unpublished on all 3 domains, lexarpephq.com link CNAME missing · ledger math fixed: [-] DOING counts as open (53 open / 147 done)"}
 ];
 // __RULES__
