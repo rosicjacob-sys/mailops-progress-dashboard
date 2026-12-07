@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:12:20.643Z",
+  "generatedAt": "2026-12-07T08:03:56.583Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -214,6 +214,13 @@
       }
     ],
     "ci": [
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-07T04:05:22Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/47746756762"
+      },
       {
         "name": "CI",
         "status": "completed",
