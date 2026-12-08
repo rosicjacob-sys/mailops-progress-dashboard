@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:57:23.996Z",
+  "generatedAt": "2026-12-08T18:19:43.264Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
