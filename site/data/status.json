@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:59:13.721Z",
+  "generatedAt": "2026-12-15T13:53:59.161Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -153,87 +153,87 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
-        "sha": "28915a88",
-        "date": "2026-12-12T16:19:04Z",
-        "msg": "Add absolute workspace rules for Cline and Claude: no deletions or unapproved changes, over-communication"
+        "sha": "fb9e5acd",
+        "date": "2026-12-15T13:38:51Z",
+        "msg": "CC-06: post-ship live re-check evidence (Excel-paste twin live: table.board + flattened cells)"
       },
       {
-        "sha": "4d46946a",
-        "date": "2026-12-06T15:39:46Z",
-        "msg": "Merge pull request #68 from rosicjacob-sys/owner/reset-session-docs"
+        "sha": "23bf0b43",
+        "date": "2026-12-15T13:36:35Z",
+        "msg": "CC-06: lane board Excel-paste twin of the 222 board (owner choice: Full twin) - table.board styling (13px, bottom-border"
       },
       {
-        "sha": "28756b74",
-        "date": "2026-12-06T15:37:00Z",
-        "msg": "D-152: owner reset session — KumoMTA pre-flight, investor grading, owner plan, dev handoff, CI gate"
+        "sha": "6c03bcbb",
+        "date": "2026-12-15T13:27:06Z",
+        "msg": "CC-05: post-ship live re-check evidence (exact 9-column board live; old board header gone; Prio</th> occurrences mapped "
       },
       {
-        "sha": "43387f25",
-        "date": "2026-12-03T14:46:42Z",
-        "msg": "Merge pull request #67: safely move restored Brevo senders to Mailgun"
+        "sha": "0ffcb821",
+        "date": "2026-12-15T13:15:19Z",
+        "msg": "CC-05: lane board columns matched EXACTLY to the 222 reference board - id/lane/task/use this model/fallbacks/priority/li"
       },
       {
-        "sha": "f848c5d1",
-        "date": "2026-12-03T14:45:23Z",
-        "msg": "V2-DOMAIN-MAILGUN-MOVE: safely migrate restored Brevo senders to Mailgun"
+        "sha": "40a7aaa9",
+        "date": "2026-12-15T13:01:49Z",
+        "msg": "CC-04: post-ship live re-check evidence (white theme live)"
       },
       {
-        "sha": "4c50891d",
-        "date": "2026-12-03T12:23:39Z",
-        "msg": "Merge pull request #66: collect direct-lane replies from Zoho"
+        "sha": "7233f756",
+        "date": "2026-12-15T12:59:36Z",
+        "msg": "CC-04: Command Center light theme (owner request: white background) - full palette conversion, pills recolored, all sele"
       },
       {
-        "sha": "08d64380",
-        "date": "2026-12-02T05:30:36Z",
-        "msg": "V2-ZOHO-REPLY-INTAKE: collect direct-lane replies from Zoho"
+        "sha": "b82c193e",
+        "date": "2026-12-15T12:13:56Z",
+        "msg": "CC-03: post-ship live re-check evidence (golden rule live in every prompt; library intro live)"
       },
       {
-        "sha": "3202b7d4",
-        "date": "2026-12-01T06:22:01Z",
-        "msg": "Merge pull request #65 from rosicjacob-sys/jjappss/dazzling-hopper-0e7he7"
+        "sha": "bbc1f932",
+        "date": "2026-12-15T12:07:50Z",
+        "msg": "CC-03: commit-record evidence (cc03-commit.txt)"
       },
       {
-        "sha": "55c0c52a",
-        "date": "2026-12-01T05:54:04Z",
-        "msg": "DNS: a domain on a KumoMTA server shows and is checked against KumoMTA's records, not Google's (D-149)"
+        "sha": "d0171b07",
+        "date": "2026-12-15T12:07:16Z",
+        "msg": "CC-03: machine-bound credential system (no USB) - _vault (vault.ps1 DPAPI + install-ssh-key.ps1 -FromShared/-StoreShared"
       },
       {
-        "sha": "9e6a84da",
-        "date": "2026-11-30T09:04:43Z",
-        "msg": "Merge pull request #64 from rosicjacob-sys/jjappss/dazzling-hopper-0e7he7"
+        "sha": "07d0ee10",
+        "date": "2026-12-15T11:49:37Z",
+        "msg": "CC-02: post-ship live re-check evidence (all views verified live, dark theme intact)"
       },
       {
-        "sha": "7e215212",
-        "date": "2026-11-29T17:15:27Z",
-        "msg": "Tests: anchor date-sensitive fixtures to each suite's fixed clock"
+        "sha": "85d6b6f0",
+        "date": "2026-12-15T11:48:14Z",
+        "msg": "CC-02: record ship-evidence commit log (cc02-evidence-commit.txt)"
       },
       {
-        "sha": "16d7061f",
-        "date": "2026-11-29T15:20:40Z",
-        "msg": "Merge pull request #63 from rosicjacob-sys/jjappss/dazzling-hopper-0e7he7"
+        "sha": "6fbf7124",
+        "date": "2026-12-15T02:50:27Z",
+        "msg": "CC-02: add final verification evidence file (cc02-final-check.txt)"
       }
     ],
     "ci": [
       {
         "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-12T16:44:45Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/48999417199"
+        "status": "in_progress",
+        "conclusion": null,
+        "date": "2026-12-15T13:38:55Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49553215103"
+      },
+      {
+        "name": "CI",
+        "status": "in_progress",
+        "conclusion": null,
+        "date": "2026-12-15T13:36:41Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49552783571"
       },
       {
         "name": "CI",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-07T04:05:22Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/47746756762"
-      },
-      {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-06T15:39:49Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/47668287744"
+        "date": "2026-12-15T13:27:12Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49550936881"
       }
     ],
     "ledger": {
