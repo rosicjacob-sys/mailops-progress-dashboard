@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:31:38.113Z",
+  "generatedAt": "2026-12-16T21:01:41.571Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -153,6 +153,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "86e83f82",
+        "date": "2026-12-16T17:14:17Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "9dacadf1",
         "date": "2026-12-16T02:20:06Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -206,11 +211,6 @@
         "sha": "d0171b07",
         "date": "2026-12-15T12:07:16Z",
         "msg": "CC-03: machine-bound credential system (no USB) - _vault (vault.ps1 DPAPI + install-ssh-key.ps1 -FromShared/-StoreShared"
-      },
-      {
-        "sha": "07d0ee10",
-        "date": "2026-12-15T11:49:37Z",
-        "msg": "CC-02: post-ship live re-check evidence (all views verified live, dark theme intact)"
       }
     ],
     "ci": [
@@ -218,22 +218,22 @@
         "name": "Telegram heartbeat",
         "status": "completed",
         "conclusion": "failure",
-        "date": "2026-12-16T05:23:33Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49726050862"
+        "date": "2026-12-16T20:34:26Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49898494345"
       },
       {
         "name": "command-center-refresh",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-16T02:19:58Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49700561143"
+        "date": "2026-12-16T17:14:04Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49856394858"
       },
       {
-        "name": "CI",
+        "name": "Telegram heartbeat",
         "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-16T01:16:03Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49691169802"
+        "conclusion": "failure",
+        "date": "2026-12-16T05:23:33Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49726050862"
       }
     ],
     "ledger": {
