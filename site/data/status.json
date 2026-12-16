@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T13:53:59.161Z",
+  "generatedAt": "2026-12-16T08:31:38.113Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxb.mailgun.org.",
-            "10 mxa.mailgun.org."
+            "10 mxa.mailgun.org.",
+            "10 mxb.mailgun.org."
           ]
         },
         "spf": {
@@ -153,6 +153,16 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "9dacadf1",
+        "date": "2026-12-16T02:20:06Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
+        "sha": "9c20967a",
+        "date": "2026-12-16T01:15:06Z",
+        "msg": "cc: add the 5 MailOps-doc items as lanes + prompts, regenerate snapshots"
+      },
+      {
         "sha": "fb9e5acd",
         "date": "2026-12-15T13:38:51Z",
         "msg": "CC-06: post-ship live re-check evidence (Excel-paste twin live: table.board + flattened cells)"
@@ -201,39 +211,29 @@
         "sha": "07d0ee10",
         "date": "2026-12-15T11:49:37Z",
         "msg": "CC-02: post-ship live re-check evidence (all views verified live, dark theme intact)"
-      },
-      {
-        "sha": "85d6b6f0",
-        "date": "2026-12-15T11:48:14Z",
-        "msg": "CC-02: record ship-evidence commit log (cc02-evidence-commit.txt)"
-      },
-      {
-        "sha": "6fbf7124",
-        "date": "2026-12-15T02:50:27Z",
-        "msg": "CC-02: add final verification evidence file (cc02-final-check.txt)"
       }
     ],
     "ci": [
       {
-        "name": "CI",
-        "status": "in_progress",
-        "conclusion": null,
-        "date": "2026-12-15T13:38:55Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49553215103"
+        "name": "Telegram heartbeat",
+        "status": "completed",
+        "conclusion": "failure",
+        "date": "2026-12-16T05:23:33Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49726050862"
       },
       {
-        "name": "CI",
-        "status": "in_progress",
-        "conclusion": null,
-        "date": "2026-12-15T13:36:41Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49552783571"
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-16T02:19:58Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49700561143"
       },
       {
         "name": "CI",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-15T13:27:12Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49550936881"
+        "date": "2026-12-16T01:16:03Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49691169802"
       }
     ],
     "ledger": {
