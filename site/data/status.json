@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:58:41.778Z",
+  "generatedAt": "2026-12-17T22:02:10.310Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "3d5f9798",
+        "date": "2026-12-17T13:03:48Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "0f1cd444",
         "date": "2026-12-17T05:52:02Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -206,34 +211,29 @@
         "sha": "fb9e5acd",
         "date": "2026-12-15T13:38:51Z",
         "msg": "CC-06: post-ship live re-check evidence (Excel-paste twin live: table.board + flattened cells)"
-      },
-      {
-        "sha": "23bf0b43",
-        "date": "2026-12-15T13:36:35Z",
-        "msg": "CC-06: lane board Excel-paste twin of the 222 board (owner choice: Full twin) - table.board styling (13px, bottom-border"
       }
     ],
     "ci": [
+      {
+        "name": "Telegram heartbeat",
+        "status": "completed",
+        "conclusion": "failure",
+        "date": "2026-12-17T17:26:06Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50113644639"
+      },
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-17T13:03:40Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50059301235"
+      },
       {
         "name": "command-center-refresh",
         "status": "completed",
         "conclusion": "success",
         "date": "2026-12-17T05:51:54Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49987105504"
-      },
-      {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-17T02:51:50Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49962811105"
-      },
-      {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-17T00:21:11Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49940478480"
       }
     ],
     "ledger": {
