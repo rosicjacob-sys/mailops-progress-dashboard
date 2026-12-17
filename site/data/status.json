@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:48:25.440Z",
+  "generatedAt": "2026-12-17T12:58:41.778Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -153,6 +153,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "0f1cd444",
+        "date": "2026-12-17T05:52:02Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "dc4d2959",
         "date": "2026-12-17T02:51:47Z",
         "msg": "Merge pull request #69 from rosicjacob-sys/fix/mailgun-limit-display"
@@ -206,14 +211,16 @@
         "sha": "23bf0b43",
         "date": "2026-12-15T13:36:35Z",
         "msg": "CC-06: lane board Excel-paste twin of the 222 board (owner choice: Full twin) - table.board styling (13px, bottom-border"
-      },
-      {
-        "sha": "6c03bcbb",
-        "date": "2026-12-15T13:27:06Z",
-        "msg": "CC-05: post-ship live re-check evidence (exact 9-column board live; old board header gone; Prio</th> occurrences mapped "
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-17T05:51:54Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49987105504"
+      },
       {
         "name": "CI",
         "status": "completed",
@@ -227,13 +234,6 @@
         "conclusion": "success",
         "date": "2026-12-17T00:21:11Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49940478480"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-17T00:04:54Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49937813349"
       }
     ],
     "ledger": {
