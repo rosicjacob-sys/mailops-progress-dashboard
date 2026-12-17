@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:01:41.571Z",
+  "generatedAt": "2026-12-17T05:48:25.440Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxb.mailgun.org.",
-            "10 mxa.mailgun.org."
+            "10 mxa.mailgun.org.",
+            "10 mxb.mailgun.org."
           ]
         },
         "spf": {
@@ -153,6 +153,36 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "dc4d2959",
+        "date": "2026-12-17T02:51:47Z",
+        "msg": "Merge pull request #69 from rosicjacob-sys/fix/mailgun-limit-display"
+      },
+      {
+        "sha": "9f4fe8c0",
+        "date": "2026-12-17T00:21:06Z",
+        "msg": "Merge remote-tracking branch 'origin/main'"
+      },
+      {
+        "sha": "50b35142",
+        "date": "2026-12-17T00:20:20Z",
+        "msg": "fix(routing): Qwen4-35B uncensored is the available pool model; strip Qwen3 fallbacks + naming note"
+      },
+      {
+        "sha": "4c5874c0",
+        "date": "2026-12-17T00:05:02Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
+        "sha": "293521f5",
+        "date": "2026-12-16T23:42:15Z",
+        "msg": "Merge remote-tracking branch 'origin/main'"
+      },
+      {
+        "sha": "0d445272",
+        "date": "2026-12-16T23:41:11Z",
+        "msg": "Parallel-Qwen4 operating model: refusal-safety routing + dispatcher + 11 parallel sub-tasks + dashboard panels"
+      },
+      {
         "sha": "86e83f82",
         "date": "2026-12-16T17:14:17Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -181,65 +211,36 @@
         "sha": "6c03bcbb",
         "date": "2026-12-15T13:27:06Z",
         "msg": "CC-05: post-ship live re-check evidence (exact 9-column board live; old board header gone; Prio</th> occurrences mapped "
-      },
-      {
-        "sha": "0ffcb821",
-        "date": "2026-12-15T13:15:19Z",
-        "msg": "CC-05: lane board columns matched EXACTLY to the 222 reference board - id/lane/task/use this model/fallbacks/priority/li"
-      },
-      {
-        "sha": "40a7aaa9",
-        "date": "2026-12-15T13:01:49Z",
-        "msg": "CC-04: post-ship live re-check evidence (white theme live)"
-      },
-      {
-        "sha": "7233f756",
-        "date": "2026-12-15T12:59:36Z",
-        "msg": "CC-04: Command Center light theme (owner request: white background) - full palette conversion, pills recolored, all sele"
-      },
-      {
-        "sha": "b82c193e",
-        "date": "2026-12-15T12:13:56Z",
-        "msg": "CC-03: post-ship live re-check evidence (golden rule live in every prompt; library intro live)"
-      },
-      {
-        "sha": "bbc1f932",
-        "date": "2026-12-15T12:07:50Z",
-        "msg": "CC-03: commit-record evidence (cc03-commit.txt)"
-      },
-      {
-        "sha": "d0171b07",
-        "date": "2026-12-15T12:07:16Z",
-        "msg": "CC-03: machine-bound credential system (no USB) - _vault (vault.ps1 DPAPI + install-ssh-key.ps1 -FromShared/-StoreShared"
       }
     ],
     "ci": [
       {
-        "name": "Telegram heartbeat",
+        "name": "CI",
         "status": "completed",
-        "conclusion": "failure",
-        "date": "2026-12-16T20:34:26Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49898494345"
+        "conclusion": "success",
+        "date": "2026-12-17T02:51:50Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49962811105"
+      },
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-17T00:21:11Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49940478480"
       },
       {
         "name": "command-center-refresh",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-16T17:14:04Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49856394858"
-      },
-      {
-        "name": "Telegram heartbeat",
-        "status": "completed",
-        "conclusion": "failure",
-        "date": "2026-12-16T05:23:33Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49726050862"
+        "date": "2026-12-17T00:04:54Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/49937813349"
       }
     ],
     "ledger": {
-      "open": 53,
+      "open": 54,
       "done": 147,
       "openItems": [
+        "V2-MAILGUN-LIMIT-DISPLAY",
         "V2-ZOHO-REPLY-INTAKE",
         "V2-MAILGUN-PAUSED-DNS",
         "T1-B1",
