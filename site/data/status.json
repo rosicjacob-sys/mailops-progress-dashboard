@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:18:10.543Z",
+  "generatedAt": "2026-12-18T12:40:50.863Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "985445d5",
+        "date": "2026-12-18T05:22:54Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "f3b2804f",
         "date": "2026-12-17T22:05:02Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -206,14 +211,16 @@
         "sha": "9dacadf1",
         "date": "2026-12-16T02:20:06Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "9c20967a",
-        "date": "2026-12-16T01:15:06Z",
-        "msg": "cc: add the 5 MailOps-doc items as lanes + prompts, regenerate snapshots"
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-18T05:22:42Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50231763621"
+      },
       {
         "name": "command-center-refresh",
         "status": "completed",
@@ -227,13 +234,6 @@
         "conclusion": "failure",
         "date": "2026-12-17T17:26:06Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50113644639"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-17T13:03:40Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50059301235"
       }
     ],
     "ledger": {
