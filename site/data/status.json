@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:57:10.917Z",
+  "generatedAt": "2026-12-19T05:07:12.584Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,16 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "dea80045",
+        "date": "2026-12-19T02:24:14Z",
+        "msg": "feat: Instantly warmup activity line + Resume after complaints button"
+      },
+      {
+        "sha": "f98ec593",
+        "date": "2026-12-18T21:59:13Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "612ee8a7",
         "date": "2026-12-18T12:44:43Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -201,43 +211,33 @@
         "sha": "293521f5",
         "date": "2026-12-16T23:42:15Z",
         "msg": "Merge remote-tracking branch 'origin/main'"
-      },
-      {
-        "sha": "0d445272",
-        "date": "2026-12-16T23:41:11Z",
-        "msg": "Parallel-Qwen4 operating model: refusal-safety routing + dispatcher + 11 parallel sub-tasks + dashboard panels"
-      },
-      {
-        "sha": "86e83f82",
-        "date": "2026-12-16T17:14:17Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
       }
     ],
     "ci": [
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-19T02:24:30Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50431403000"
+      },
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-18T21:59:00Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50397039569"
+      },
       {
         "name": "Telegram heartbeat",
         "status": "completed",
         "conclusion": "failure",
         "date": "2026-12-18T17:04:48Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50345224332"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-18T12:44:30Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50297897428"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-18T05:22:42Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50231763621"
       }
     ],
     "ledger": {
-      "open": 54,
+      "open": 55,
       "done": 147,
       "openItems": [
         "V2-MAILGUN-LIMIT-DISPLAY",
@@ -293,7 +293,8 @@
         "T1-KUMO-IP-PREFLIGHT",
         "V2-BASELINE-9",
         "V2-CI-GATE",
-        "V2-OPS-RESUME-1"
+        "V2-OPS-RESUME-1",
+        "V2-INSTANTLY-WARMUP-ACTIVITY"
       ]
     },
     "latestDecision": "## D-152 — Owner reset session: pre-flight doc, investor grading, handoff, CI (2026-12-06)",
