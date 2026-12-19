@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:07:12.584Z",
+  "generatedAt": "2026-12-19T11:59:53.139Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -153,6 +153,16 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "b69b6d09",
+        "date": "2026-12-19T06:15:00Z",
+        "msg": "fix: warmup-campaigns error log now includes Instantly's own reason"
+      },
+      {
+        "sha": "29a481ee",
+        "date": "2026-12-19T05:11:58Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "dea80045",
         "date": "2026-12-19T02:24:14Z",
         "msg": "feat: Instantly warmup activity line + Resume after complaints button"
@@ -201,16 +211,6 @@
         "sha": "50b35142",
         "date": "2026-12-17T00:20:20Z",
         "msg": "fix(routing): Qwen4-35B uncensored is the available pool model; strip Qwen3 fallbacks + naming note"
-      },
-      {
-        "sha": "4c5874c0",
-        "date": "2026-12-17T00:05:02Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "293521f5",
-        "date": "2026-12-16T23:42:15Z",
-        "msg": "Merge remote-tracking branch 'origin/main'"
       }
     ],
     "ci": [
@@ -218,22 +218,22 @@
         "name": "CI",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-19T02:24:30Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50431403000"
+        "date": "2026-12-19T06:16:49Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50453393934"
       },
       {
         "name": "command-center-refresh",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-18T21:59:00Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50397039569"
+        "date": "2026-12-19T05:11:44Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50447468821"
       },
       {
-        "name": "Telegram heartbeat",
+        "name": "CI",
         "status": "completed",
-        "conclusion": "failure",
-        "date": "2026-12-18T17:04:48Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50345224332"
+        "conclusion": "success",
+        "date": "2026-12-19T02:24:30Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50431403000"
       }
     ],
     "ledger": {
