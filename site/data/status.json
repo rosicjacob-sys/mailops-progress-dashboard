@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:59:53.139Z",
+  "generatedAt": "2026-12-19T17:00:35.660Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,31 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "658ff2d0",
+        "date": "2026-12-19T12:42:55Z",
+        "msg": "feat: pre-send content gate for Instantly campaigns (D-158, F091)"
+      },
+      {
+        "sha": "7be83d58",
+        "date": "2026-12-19T12:25:08Z",
+        "msg": "feat: Ops page lists complaint-paused domains with Resume (D-157, F072/F116)"
+      },
+      {
+        "sha": "85d87ae2",
+        "date": "2026-12-19T12:17:44Z",
+        "msg": "feat: SEND_DRY_RUN=on also stops Instantly campaigns and warmup campaigns (D-156, F088)"
+      },
+      {
+        "sha": "cdbdf881",
+        "date": "2026-12-19T12:06:34Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
+        "sha": "6fe44e18",
+        "date": "2026-12-19T12:01:22Z",
+        "msg": "feat: Costs page real monthly cost card with renewal dates (D-155, F117)"
+      },
+      {
         "sha": "b69b6d09",
         "date": "2026-12-19T06:15:00Z",
         "msg": "fix: warmup-campaigns error log now includes Instantly's own reason"
@@ -186,59 +211,34 @@
         "sha": "f3b2804f",
         "date": "2026-12-17T22:05:02Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "3d5f9798",
-        "date": "2026-12-17T13:03:48Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "0f1cd444",
-        "date": "2026-12-17T05:52:02Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "dc4d2959",
-        "date": "2026-12-17T02:51:47Z",
-        "msg": "Merge pull request #69 from rosicjacob-sys/fix/mailgun-limit-display"
-      },
-      {
-        "sha": "9f4fe8c0",
-        "date": "2026-12-17T00:21:06Z",
-        "msg": "Merge remote-tracking branch 'origin/main'"
-      },
-      {
-        "sha": "50b35142",
-        "date": "2026-12-17T00:20:20Z",
-        "msg": "fix(routing): Qwen4-35B uncensored is the available pool model; strip Qwen3 fallbacks + naming note"
       }
     ],
     "ci": [
       {
-        "name": "CI",
+        "name": "Telegram heartbeat",
         "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-19T06:16:49Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50453393934"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-19T05:11:44Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50447468821"
+        "conclusion": "failure",
+        "date": "2026-12-19T16:14:37Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50509725352"
       },
       {
         "name": "CI",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-19T02:24:30Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50431403000"
+        "date": "2026-12-19T12:43:13Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50488807654"
+      },
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-19T12:25:43Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50487135227"
       }
     ],
     "ledger": {
-      "open": 55,
-      "done": 147,
+      "open": 57,
+      "done": 148,
       "openItems": [
         "V2-MAILGUN-LIMIT-DISPLAY",
         "V2-ZOHO-REPLY-INTAKE",
@@ -293,8 +293,10 @@
         "T1-KUMO-IP-PREFLIGHT",
         "V2-BASELINE-9",
         "V2-CI-GATE",
-        "V2-OPS-RESUME-1",
-        "V2-INSTANTLY-WARMUP-ACTIVITY"
+        "V2-INSTANTLY-WARMUP-ACTIVITY",
+        "V2-COSTS-REAL",
+        "V2-INSTANTLY-DRYRUN",
+        "V2-INSTANTLY-CONTENT-GATE"
       ]
     },
     "latestDecision": "## D-152 — Owner reset session: pre-flight doc, investor grading, handoff, CI (2026-12-06)",
