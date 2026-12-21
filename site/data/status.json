@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:34:19.512Z",
+  "generatedAt": "2026-12-21T05:35:22.656Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "4f0ed269",
+        "date": "2026-12-20T21:36:59Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "eac054ae",
         "date": "2026-12-20T12:15:42Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -206,14 +211,16 @@
         "sha": "29a481ee",
         "date": "2026-12-19T05:11:58Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "dea80045",
-        "date": "2026-12-19T02:24:14Z",
-        "msg": "feat: Instantly warmup activity line + Resume after complaints button"
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-20T21:36:32Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50683181527"
+      },
       {
         "name": "Telegram heartbeat",
         "status": "completed",
@@ -227,13 +234,6 @@
         "conclusion": "success",
         "date": "2026-12-20T12:15:27Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50623819516"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-20T04:59:25Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50583522651"
       }
     ],
     "ledger": {
