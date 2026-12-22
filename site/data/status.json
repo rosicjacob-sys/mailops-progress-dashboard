@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:57:12.400Z",
+  "generatedAt": "2026-12-22T23:03:12.730Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,21 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "b0c8b947",
+        "date": "2026-12-22T14:23:20Z",
+        "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
+      },
+      {
+        "sha": "7a81fc7d",
+        "date": "2026-12-22T14:22:51Z",
+        "msg": "fix: a \"Worker job failed\" alert closes itself when the job next succeeds (D-160)"
+      },
+      {
+        "sha": "92216ced",
+        "date": "2026-12-22T13:59:50Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "acb4eed7",
         "date": "2026-12-22T13:43:17Z",
         "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
@@ -196,48 +211,33 @@
         "sha": "5b15784e",
         "date": "2026-12-19T21:17:41Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "61e30381",
-        "date": "2026-12-19T17:04:51Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "658ff2d0",
-        "date": "2026-12-19T12:42:55Z",
-        "msg": "feat: pre-send content gate for Instantly campaigns (D-158, F091)"
-      },
-      {
-        "sha": "7be83d58",
-        "date": "2026-12-19T12:25:08Z",
-        "msg": "feat: Ops page lists complaint-paused domains with Resume (D-157, F072/F116)"
       }
     ],
     "ci": [
       {
+        "name": "Telegram heartbeat",
+        "status": "completed",
+        "conclusion": "failure",
+        "date": "2026-12-22T18:29:47Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51136583289"
+      },
+      {
         "name": "CI",
-        "status": "in_progress",
-        "conclusion": null,
-        "date": "2026-12-22T13:43:46Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51072751486"
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-22T14:23:58Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51081424803"
       },
       {
         "name": "command-center-refresh",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-22T00:35:16Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50936456239"
-      },
-      {
-        "name": "Telegram heartbeat",
-        "status": "completed",
-        "conclusion": "failure",
-        "date": "2026-12-21T20:34:32Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50893056300"
+        "date": "2026-12-22T13:59:35Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51076060539"
       }
     ],
     "ledger": {
-      "open": 59,
+      "open": 60,
       "done": 148,
       "openItems": [
         "V2-MAILGUN-LIMIT-DISPLAY",
@@ -298,7 +298,8 @@
         "V2-INSTANTLY-DRYRUN",
         "V2-INSTANTLY-CONTENT-GATE",
         "V2-OPS-JOBS-1",
-        "V2-INBOX-INCIDENT-RESOLVE-1"
+        "V2-INBOX-INCIDENT-RESOLVE-1",
+        "V2-JOB-ALERT-RESOLVE-1"
       ]
     },
     "latestDecision": "## D-152 — Owner reset session: pre-flight doc, investor grading, handoff, CI (2026-12-06)",
