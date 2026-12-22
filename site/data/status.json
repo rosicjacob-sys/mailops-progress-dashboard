@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:31:41.042Z",
+  "generatedAt": "2026-12-22T13:57:12.400Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxb.mailgun.org.",
-            "10 mxa.mailgun.org."
+            "10 mxa.mailgun.org.",
+            "10 mxb.mailgun.org."
           ]
         },
         "spf": {
@@ -153,6 +153,21 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "acb4eed7",
+        "date": "2026-12-22T13:43:17Z",
+        "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
+      },
+      {
+        "sha": "a2c3c379",
+        "date": "2026-12-22T13:42:46Z",
+        "msg": "fix: Ops page ignores switched-off and daily jobs; inbox sync closes alerts of recovered inboxes (D-159)"
+      },
+      {
+        "sha": "6090a3b9",
+        "date": "2026-12-22T00:35:29Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "25ba25c2",
         "date": "2026-12-21T15:20:13Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -196,48 +211,33 @@
         "sha": "7be83d58",
         "date": "2026-12-19T12:25:08Z",
         "msg": "feat: Ops page lists complaint-paused domains with Resume (D-157, F072/F116)"
-      },
-      {
-        "sha": "85d87ae2",
-        "date": "2026-12-19T12:17:44Z",
-        "msg": "feat: SEND_DRY_RUN=on also stops Instantly campaigns and warmup campaigns (D-156, F088)"
-      },
-      {
-        "sha": "cdbdf881",
-        "date": "2026-12-19T12:06:34Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "6fe44e18",
-        "date": "2026-12-19T12:01:22Z",
-        "msg": "feat: Costs page real monthly cost card with renewal dates (D-155, F117)"
       }
     ],
     "ci": [
+      {
+        "name": "CI",
+        "status": "in_progress",
+        "conclusion": null,
+        "date": "2026-12-22T13:43:46Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51072751486"
+      },
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-22T00:35:16Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50936456239"
+      },
       {
         "name": "Telegram heartbeat",
         "status": "completed",
         "conclusion": "failure",
         "date": "2026-12-21T20:34:32Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50893056300"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-21T15:19:59Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50832541770"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-21T05:40:03Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/50736966255"
       }
     ],
     "ledger": {
-      "open": 57,
+      "open": 59,
       "done": 148,
       "openItems": [
         "V2-MAILGUN-LIMIT-DISPLAY",
@@ -296,7 +296,9 @@
         "V2-INSTANTLY-WARMUP-ACTIVITY",
         "V2-COSTS-REAL",
         "V2-INSTANTLY-DRYRUN",
-        "V2-INSTANTLY-CONTENT-GATE"
+        "V2-INSTANTLY-CONTENT-GATE",
+        "V2-OPS-JOBS-1",
+        "V2-INBOX-INCIDENT-RESOLVE-1"
       ]
     },
     "latestDecision": "## D-152 — Owner reset session: pre-flight doc, investor grading, handoff, CI (2026-12-06)",
