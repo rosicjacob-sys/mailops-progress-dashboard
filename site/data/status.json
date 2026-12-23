@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T05:57:47.524Z",
+  "generatedAt": "2026-12-23T13:44:11.035Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,21 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "a152a0c4",
+        "date": "2026-12-23T10:38:26Z",
+        "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
+      },
+      {
+        "sha": "53704cdc",
+        "date": "2026-12-23T10:37:36Z",
+        "msg": "fix: a domain's \"listed on a blocklist\" alert closes itself when a fresh check finds it clean (D-164)"
+      },
+      {
+        "sha": "885da2bc",
+        "date": "2026-12-23T05:59:55Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "d0aba7eb",
         "date": "2026-12-23T01:52:23Z",
         "msg": "fix: GlockApps tests on Instantly domains use the Instantly account's key when there is no single legacy key (D-163)"
@@ -196,21 +211,6 @@
         "sha": "acb4eed7",
         "date": "2026-12-22T13:43:17Z",
         "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
-      },
-      {
-        "sha": "a2c3c379",
-        "date": "2026-12-22T13:42:46Z",
-        "msg": "fix: Ops page ignores switched-off and daily jobs; inbox sync closes alerts of recovered inboxes (D-159)"
-      },
-      {
-        "sha": "6090a3b9",
-        "date": "2026-12-22T00:35:29Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "25ba25c2",
-        "date": "2026-12-21T15:20:13Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
       }
     ],
     "ci": [
@@ -218,26 +218,26 @@
         "name": "CI",
         "status": "completed",
         "conclusion": "success",
+        "date": "2026-12-23T10:38:43Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51311538134"
+      },
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-23T05:59:41Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51261338432"
+      },
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
         "date": "2026-12-23T01:52:43Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51222584893"
-      },
-      {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-23T01:15:43Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51216577235"
-      },
-      {
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-23T00:39:05Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51210330746"
       }
     ],
     "ledger": {
-      "open": 63,
+      "open": 64,
       "done": 148,
       "openItems": [
         "V2-MAILGUN-LIMIT-DISPLAY",
@@ -302,7 +302,8 @@
         "V2-JOB-ALERT-RESOLVE-1",
         "V2-MAILGUN-KEYS-TOGETHER-1",
         "V2-MAILGUN-STALE-ERROR-1",
-        "V2-GLOCKAPPS-ACCOUNT-KEY-1"
+        "V2-GLOCKAPPS-ACCOUNT-KEY-1",
+        "V2-DOMAIN-ALERT-RESOLVE-1"
       ]
     },
     "latestDecision": "## D-152 — Owner reset session: pre-flight doc, investor grading, handoff, CI (2026-12-06)",
