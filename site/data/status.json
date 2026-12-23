@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:03:12.730Z",
+  "generatedAt": "2026-12-23T05:57:47.524Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -62,8 +62,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -153,6 +153,31 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "d0aba7eb",
+        "date": "2026-12-23T01:52:23Z",
+        "msg": "fix: GlockApps tests on Instantly domains use the Instantly account's key when there is no single legacy key (D-163)"
+      },
+      {
+        "sha": "5566b258",
+        "date": "2026-12-23T01:15:19Z",
+        "msg": "fix: the Mailgun card ignores a webhook-signature error from before the keys were saved (D-162)"
+      },
+      {
+        "sha": "b89d300f",
+        "date": "2026-12-23T00:38:51Z",
+        "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
+      },
+      {
+        "sha": "354b2818",
+        "date": "2026-12-23T00:38:39Z",
+        "msg": "fix: the Lanes Mailgun drawer saves the API key and webhook signing key together (D-161)"
+      },
+      {
+        "sha": "b7a5559f",
+        "date": "2026-12-22T23:06:24Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "b0c8b947",
         "date": "2026-12-22T14:23:20Z",
         "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
@@ -186,58 +211,33 @@
         "sha": "25ba25c2",
         "date": "2026-12-21T15:20:13Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "b2b96eb9",
-        "date": "2026-12-21T05:40:16Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "4f0ed269",
-        "date": "2026-12-20T21:36:59Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "eac054ae",
-        "date": "2026-12-20T12:15:42Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "e40ad595",
-        "date": "2026-12-20T04:59:39Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "5b15784e",
-        "date": "2026-12-19T21:17:41Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
       }
     ],
     "ci": [
       {
-        "name": "Telegram heartbeat",
+        "name": "CI",
         "status": "completed",
-        "conclusion": "failure",
-        "date": "2026-12-22T18:29:47Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51136583289"
+        "conclusion": "success",
+        "date": "2026-12-23T01:52:43Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51222584893"
       },
       {
         "name": "CI",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-22T14:23:58Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51081424803"
+        "date": "2026-12-23T01:15:43Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51216577235"
       },
       {
-        "name": "command-center-refresh",
+        "name": "CI",
         "status": "completed",
         "conclusion": "success",
-        "date": "2026-12-22T13:59:35Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51076060539"
+        "date": "2026-12-23T00:39:05Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51210330746"
       }
     ],
     "ledger": {
-      "open": 60,
+      "open": 63,
       "done": 148,
       "openItems": [
         "V2-MAILGUN-LIMIT-DISPLAY",
@@ -299,7 +299,10 @@
         "V2-INSTANTLY-CONTENT-GATE",
         "V2-OPS-JOBS-1",
         "V2-INBOX-INCIDENT-RESOLVE-1",
-        "V2-JOB-ALERT-RESOLVE-1"
+        "V2-JOB-ALERT-RESOLVE-1",
+        "V2-MAILGUN-KEYS-TOGETHER-1",
+        "V2-MAILGUN-STALE-ERROR-1",
+        "V2-GLOCKAPPS-ACCOUNT-KEY-1"
       ]
     },
     "latestDecision": "## D-152 — Owner reset session: pre-flight doc, investor grading, handoff, CI (2026-12-06)",
