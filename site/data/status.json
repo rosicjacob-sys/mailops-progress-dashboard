@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:59:46.056Z",
+  "generatedAt": "2026-12-24T13:48:59.923Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -153,6 +153,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "1113b806",
+        "date": "2026-12-24T06:03:41Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "d95e5e7a",
         "date": "2026-12-23T22:56:15Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -206,14 +211,16 @@
         "sha": "b0c8b947",
         "date": "2026-12-22T14:23:20Z",
         "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
-      },
-      {
-        "sha": "7a81fc7d",
-        "date": "2026-12-22T14:22:51Z",
-        "msg": "fix: a \"Worker job failed\" alert closes itself when the job next succeeds (D-160)"
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-24T06:03:29Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51523055466"
+      },
       {
         "name": "command-center-refresh",
         "status": "completed",
@@ -227,13 +234,6 @@
         "conclusion": "failure",
         "date": "2026-12-23T18:24:25Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51406114398"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-23T13:48:39Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51347981343"
       }
     ],
     "ledger": {
