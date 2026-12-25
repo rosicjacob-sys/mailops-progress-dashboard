@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:42:21.791Z",
+  "generatedAt": "2026-12-25T22:51:10.556Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -155,6 +155,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "556adac2",
+        "date": "2026-12-25T13:45:58Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "8cf0a469",
         "date": "2026-12-25T05:59:31Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -208,34 +213,29 @@
         "sha": "5566b258",
         "date": "2026-12-23T01:15:19Z",
         "msg": "fix: the Mailgun card ignores a webhook-signature error from before the keys were saved (D-162)"
-      },
-      {
-        "sha": "b89d300f",
-        "date": "2026-12-23T00:38:51Z",
-        "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
       }
     ],
     "ci": [
+      {
+        "name": "Telegram heartbeat",
+        "status": "completed",
+        "conclusion": "failure",
+        "date": "2026-12-25T18:03:29Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51826206910"
+      },
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-25T13:45:45Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51794518961"
+      },
       {
         "name": "command-center-refresh",
         "status": "completed",
         "conclusion": "success",
         "date": "2026-12-25T05:59:20Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51735892924"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-24T22:54:14Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51681847064"
-      },
-      {
-        "name": "Telegram heartbeat",
-        "status": "completed",
-        "conclusion": "failure",
-        "date": "2026-12-24T18:03:25Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51640004427"
       }
     ],
     "ledger": {
