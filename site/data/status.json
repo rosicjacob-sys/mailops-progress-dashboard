@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:56:48.285Z",
+  "generatedAt": "2026-12-25T13:42:21.791Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -64,8 +64,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxa.mailgun.org.",
-            "10 mxb.mailgun.org."
+            "10 mxb.mailgun.org.",
+            "10 mxa.mailgun.org."
           ]
         },
         "spf": {
@@ -155,6 +155,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "8cf0a469",
+        "date": "2026-12-25T05:59:31Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "93c8b23d",
         "date": "2026-12-24T22:54:27Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -208,14 +213,16 @@
         "sha": "b89d300f",
         "date": "2026-12-23T00:38:51Z",
         "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
-      },
-      {
-        "sha": "354b2818",
-        "date": "2026-12-23T00:38:39Z",
-        "msg": "fix: the Lanes Mailgun drawer saves the API key and webhook signing key together (D-161)"
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-25T05:59:20Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51735892924"
+      },
       {
         "name": "command-center-refresh",
         "status": "completed",
@@ -229,13 +236,6 @@
         "conclusion": "failure",
         "date": "2026-12-24T18:03:25Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51640004427"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-24T13:52:19Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51598706215"
       }
     ],
     "ledger": {
