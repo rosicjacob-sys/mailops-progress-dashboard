@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:49:57.271Z",
+  "generatedAt": "2026-12-26T12:58:17.670Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -155,6 +155,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "f3ab0e25",
+        "date": "2026-12-26T05:52:37Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "42ea0c51",
         "date": "2026-12-25T22:54:35Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -208,14 +213,16 @@
         "sha": "885da2bc",
         "date": "2026-12-23T05:59:55Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "d0aba7eb",
-        "date": "2026-12-23T01:52:23Z",
-        "msg": "fix: GlockApps tests on Instantly domains use the Instantly account's key when there is no single legacy key (D-163)"
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-26T05:52:26Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51905499105"
+      },
       {
         "name": "command-center-refresh",
         "status": "completed",
@@ -229,13 +236,6 @@
         "conclusion": "failure",
         "date": "2026-12-25T18:03:29Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51826206910"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-25T13:45:45Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51794518961"
       }
     ],
     "ledger": {
