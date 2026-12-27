@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:47:04.697Z",
+  "generatedAt": "2026-12-27T05:41:12.678Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -155,6 +155,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "43c444c6",
+        "date": "2026-12-26T21:50:06Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "f7e17008",
         "date": "2026-12-26T13:01:57Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -208,14 +213,16 @@
         "sha": "a152a0c4",
         "date": "2026-12-23T10:38:26Z",
         "msg": "Merge branch 'main' of https://github.com/rosicjacob-sys/037-EMAIL-MARKETING"
-      },
-      {
-        "sha": "53704cdc",
-        "date": "2026-12-23T10:37:36Z",
-        "msg": "fix: a domain's \"listed on a blocklist\" alert closes itself when a fresh check finds it clean (D-164)"
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-26T21:49:51Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/52013726880"
+      },
       {
         "name": "Telegram heartbeat",
         "status": "completed",
@@ -229,13 +236,6 @@
         "conclusion": "success",
         "date": "2026-12-26T13:01:44Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51951418042"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-26T05:52:26Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/51905499105"
       }
     ],
     "ledger": {
