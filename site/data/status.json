@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:55:44.216Z",
+  "generatedAt": "2026-12-30T06:18:13.055Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -64,8 +64,8 @@
         "mx": {
           "status": "ok",
           "detail": [
-            "10 mxb.mailgun.org.",
-            "10 mxa.mailgun.org."
+            "10 mxa.mailgun.org.",
+            "10 mxb.mailgun.org."
           ]
         },
         "spf": {
@@ -155,6 +155,11 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "a931c6d1",
+        "date": "2026-12-29T19:57:35Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "994c7b07",
         "date": "2026-12-29T07:06:32Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -208,14 +213,16 @@
         "sha": "556adac2",
         "date": "2026-12-25T13:45:58Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "8cf0a469",
-        "date": "2026-12-25T05:59:31Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
       }
     ],
     "ci": [
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2026-12-29T19:57:23Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/52601697241"
+      },
       {
         "name": "Telegram heartbeat",
         "status": "completed",
@@ -229,13 +236,6 @@
         "conclusion": "success",
         "date": "2026-12-29T07:06:17Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/52469875686"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-28T22:27:49Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/52399125391"
       }
     ],
     "ledger": {
