@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:49:20.280Z",
+  "generatedAt": "2027-01-02T06:05:25.251Z",
   "domains": [
     {
       "domain": "lexarpephq.com",
@@ -155,6 +155,16 @@
     "repo": "rosicjacob-sys/037-EMAIL-MARKETING",
     "commits": [
       {
+        "sha": "135d22cb",
+        "date": "2027-01-02T02:26:16Z",
+        "msg": "fix: a GlockApps test asks for the Gmail, Outlook and Yahoo seed inboxes"
+      },
+      {
+        "sha": "b3d1f79e",
+        "date": "2027-01-01T19:51:52Z",
+        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
+      },
+      {
         "sha": "967f3f2d",
         "date": "2027-01-01T06:54:31Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
@@ -203,39 +213,29 @@
         "sha": "41980290",
         "date": "2026-12-28T06:31:59Z",
         "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "417534b0",
-        "date": "2026-12-27T22:16:38Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
-      },
-      {
-        "sha": "a28dca03",
-        "date": "2026-12-27T13:16:35Z",
-        "msg": "cc: refresh snapshots (scheduled 6h cadence)"
       }
     ],
     "ci": [
+      {
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2027-01-02T02:26:29Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/53235698890"
+      },
+      {
+        "name": "command-center-refresh",
+        "status": "completed",
+        "conclusion": "success",
+        "date": "2027-01-01T19:51:44Z",
+        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/53190721331"
+      },
       {
         "name": "Telegram heartbeat",
         "status": "completed",
         "conclusion": "failure",
         "date": "2027-01-01T19:13:13Z",
         "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/53186099103"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2027-01-01T06:54:23Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/53103408647"
-      },
-      {
-        "name": "command-center-refresh",
-        "status": "completed",
-        "conclusion": "success",
-        "date": "2026-12-31T19:50:18Z",
-        "url": "https://github.com/rosicjacob-sys/037-EMAIL-MARKETING/actions/runs/53028348641"
       }
     ],
     "ledger": {
